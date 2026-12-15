@@ -1,0 +1,9 @@
+request_id,category,supplier,amount_usd,savings_usd,time_level1_days,time_level2_days,time_xlt_days,status
+REQ-3001,IT Services,Northwind IT Services,82000,8000,2,8,16,Approved
+REQ-3002,Facilities,BlueRiver Facilities,52000,6500,3,7,15,Approved
+REQ-3003,Consulting,Contoso Consulting,140000,12000,4,14,26,Approved
+REQ-3004,IT Hardware,Adventure Works Hardware,45000,4800,2,9,18,Approved
+REQ-3005,IT Services,Northwind IT Services,76000,9000,1,6,12,Approved
+REQ-3006,Consulting,Contoso Consulting,118000,10500,5,15,27,Approved
+REQ-3007,Facilities,BlueRiver Facilities,50000,7200,2,5,11,Approved
+REQ-3008,IT Hardware,Adventure Works Hardware,54000,6000,3,8,17,Rejected

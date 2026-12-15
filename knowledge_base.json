@@ -1,0 +1,20 @@
+{
+  "faq": [
+    {
+      "question": "Who approves spend above the approval limit?",
+      "answer": "Spend above the approval limit goes to the executive leadership team (XLT) after the first two approval levels."
+    },
+    {
+      "question": "How long does approval take?",
+      "answer": "Each request moves through three levels: level 1 (about 1 to 5 days), level 2 (about 5 to 15 days), and XLT (about 11 to 27 days). The XLT step is the slowest."
+    },
+    {
+      "question": "What does verified savings mean?",
+      "answer": "Verified savings are the savings confirmed against the contract or purchase record after review. They can be lower than the claimed savings."
+    },
+    {
+      "question": "How do I ask for a new report?",
+      "answer": "Send a request to the analytics team with the data you need and the date you need it."
+    }
+  ]
+}
